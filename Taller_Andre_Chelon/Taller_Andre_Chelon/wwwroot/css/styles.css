@@ -1,0 +1,157 @@
+﻿/* Mejor visual */
+.navbar-default {
+    background: #ffffff !important;
+    border: none !important;
+}
+
+    /* Hover más elegante y visible */
+    .navbar-default .nav-link:hover {
+        color: #f5a300 !important;
+        background: transparent !important;
+    }
+
+/* Botón Contacto moderno */
+.nav-btn {
+    background: #f5a300;
+    color: #fff !important;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+    .nav-btn:hover {
+        background: #333 !important;
+        color: #fff !important;
+    }
+
+/* Iconos del navbar */
+.navbar-nav > li > a i {
+    margin-right: 6px;
+}
+
+/* Íconos redes sociales */
+.navbar-nav.navbar-right > li > a:hover {
+    color: #f5a300 !important;
+}
+
+.navbar-brand i {
+    margin-right: 6px;
+}
+
+.navbar-brand img {
+    object-fit: contain;
+}
+
+.nav-link {
+    font-size: 17px !important;
+    font-weight: 500;
+    color: #333 !important;
+}
+
+.btn-secondary {
+    background: #5c636a;
+    border: none;
+}
+
+    .btn-secondary:hover {
+        background: #444;
+    }
+
+
+
+
+
+
+
+/* PARTE DEL INDEX */
+
+/* Fondo general */
+body {
+    background-color: #F7F7F7;
+    color: #333333;
+}
+
+/* Hero section */
+.hero-section {
+    background-color: #F7F7F7;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+/* Imagen/logo */
+.hero-logo {
+    max-width: 350px;
+    margin-top: 20px;
+    filter: drop-shadow(0 4px 12px rgba(0,0,0,0.12));
+}
+
+/* Botón */
+.btn-primary {
+    background-color: #0D6EFD;
+    border-color: #0D6EFD;
+}
+
+    .btn-primary:hover {
+        background-color: #0B5ED7;
+        border-color: #0A58CA;
+    }
+
+/* Navbar colores */
+.navbar {
+    background-color: #FFFFFF !important;
+    border-bottom: 1px solid #DDDDDD;
+}
+
+.nav-link {
+    color: #1E1E1E !important;
+    font-weight: 500;
+}
+
+    .nav-link:hover {
+        color: #0D6EFD !important;
+    }
+
+
+/* ============================================
+   HERO
+============================================ */
+.hero-section {
+    background-color: #F7F7F7;
+}
+
+.hero-logo {
+    max-width: 350px;
+    filter: drop-shadow(0 4px 12px rgba(0,0,0,0.12));
+}
+
+/* ============================================
+   CARDS DE SERVICIOS
+============================================ */
+.service-card {
+    border: 1px solid #DDDDDD;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    transition: all 0.3s ease;
+}
+
+    .service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    }
+
+/* ============================================
+   WHY US
+============================================ */
+.why-us-section {
+    background-color: #F7F7F7;
+}
+
+    .why-us-section h5 {
+        font-weight: 600;
+    }
+
+/* ============================================
+   CTA FINAL
+============================================ */
+.cta-section {
+    background-color: #FFFFFF;
+}

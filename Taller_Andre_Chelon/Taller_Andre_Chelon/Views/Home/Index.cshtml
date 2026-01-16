@@ -1,0 +1,222 @@
+﻿<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Taller: Nombre del Taller</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f7f9fc;
+            --card: #ffffff;
+            --accent: #FF6B35;
+            --muted: #6b7280;
+            --text: #0f1724;
+            --radius: 10px;
+            --container: 1100px;
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.45
+        }
+
+        .container {
+            max-width: var(--container);
+            margin: 0 auto;
+            padding: 0 20px
+        }
+
+        header {
+            background: transparent;
+            padding: 18px 0
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between
+        }
+
+        .logo {
+            font-family: Poppins, sans-serif;
+            font-weight: 600;
+            color: var(--text)
+        }
+
+        nav a {
+            margin-left: 18px;
+            color: var(--muted);
+            text-decoration: none
+        }
+
+        .hero {
+            padding: 56px 0;
+            display: grid;
+            grid-template-columns: 1fr 360px;
+            gap: 32px;
+            align-items: center
+        }
+
+            .hero h1 {
+                margin: 0;
+                font-size: 2rem
+            }
+
+        .lead {
+            color: var(--muted);
+            margin-top: 12px
+        }
+
+        .cta {
+            margin-top: 18px
+        }
+
+        .btn {
+            background: var(--accent);
+            color: white;
+            padding: 12px 18px;
+            border-radius: 8px;
+            border: 0;
+            cursor: pointer;
+            font-weight: 600
+        }
+
+        .card {
+            background: var(--card);
+            padding: 18px;
+            border-radius: var(--radius);
+            box-shadow: 0 6px 18px rgba(12,16,25,0.06)
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 18px;
+            margin: 36px 0
+        }
+
+        .service h3 {
+            margin: 8px 0 0;
+            font-size: 1.05rem
+        }
+
+        form label {
+            display: block;
+            font-size: .9rem;
+            margin-bottom: 6px;
+            color: var(--muted)
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #e6e9ef
+        }
+
+        footer {
+            padding: 28px 0;
+            color: var(--muted);
+            font-size: .9rem
+        }
+        /* Responsive */
+        @media (max-width:900px) {
+            .hero
+
+        {
+            grid-template-columns: 1fr;
+            padding: 32px 0
+        }
+
+        .services {
+            grid-template-columns: repeat(2,1fr)
+        }
+
+        }
+        @media (max-width:520px) {
+            .services
+
+        {
+            grid-template-columns: 1fr
+        }
+
+        nav a {
+            display: none
+        }
+
+        }
+    </style>
+</head>
+
+    <header>
+        <div class="container nav">
+            <div class="logo">TallerNombre</div>
+            <nav>
+                <a href="#taller">Taller</a>
+                <a href="#programa">Programa</a>
+                <a href="#inscripcion">Inscripción</a>
+                <a href="#contacto">Contacto</a> 
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div>
+                <h1>Aprende X en 2 días — Taller intensivo</h1>
+                <p class="lead">Un taller práctico para aprender X desde cero. Plazas limitadas. Trae tu portátil y ganas de crear.</p>
+                <div class="cta">
+                    <button class="btn" onclick="document.getElementById('inscripcion').scrollIntoView({behavior:'smooth'})">Inscribirme</button>
+                </div>
+            </div>
+
+            <aside class="card" id="inscripcion" aria-labelledby="insc-title">
+                <h2 id="insc-title">Inscripción rápida</h2>
+                <form onsubmit="event.preventDefault(); alert('Inscripción enviada (demo)');">
+                    <label for="nombre">Nombre</label>
+                    <input id="nombre" required />
+                    <label for="email">Email</label>
+                    <input id="email" type="email" required />
+                    <label for="taller">Opción</label>
+                    <select id="taller">
+                        <option>Fecha 1 — Sábado</option>
+                        <option>Fecha 2 — Domingo</option>
+                    </select>
+                    <div style="margin-top:12px">
+                        <button class="btn" type="submit">Enviar inscripción</button>
+                    </div>
+                </form>
+            </aside>
+        </section>
+
+        <section id="taller">
+            <h2>Sobre el taller</h2>
+            <p class="lead">Objetivos, descripción breve y a quién va dirigido.</p>
+        </section>
+
+        <section id="programa">
+            <h2>Programa</h2>
+            <div class="services">
+                <div class="card service"><strong>Sesión 1</strong><h3>Introducción y teoría</h3></div>
+                <div class="card service"><strong>Sesión 2</strong><h3>Práctica guiada</h3></div>
+                <div class="card service"><strong>Sesión 3</strong><h3>Proyecto y cierre</h3></div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Correo: contacto@taller.com • Tel: +34 600 000 000</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            © 2026 TallerNombre — Dirección • Redes sociales
+        </div>
+    </footer>
